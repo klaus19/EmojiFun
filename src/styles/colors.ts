@@ -1,0 +1,23 @@
+// src/styles/colors.ts
+export const colors = {
+  primary: '#007bff',
+  secondary: '#6c757d',
+  success: '#28a745',
+  danger: '#dc3545',
+  warning: '#ffc107',
+  info: '#17a2b8',
+  light: '#f8f9fa',
+  dark: '#2c3e50',
+  white: '#ffffff',
+  gray: '#6c757d',
+  lightGray: '#e9ecef',
+  mutedGray: '#adb5bd',
+  background: '#f8f9fa',
+  cardBackground: '#ffffff',
+  textPrimary: '#2c3e50',
+  textSecondary: '#6c757d',
+  textMuted: '#adb5bd',
+  border: '#e9ecef',
+  placeholder: '#6c757d',
+  shadow: '#000000',
+};
